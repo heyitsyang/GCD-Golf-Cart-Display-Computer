@@ -69,7 +69,7 @@ Five icons run along the bottom of the screen:
 | Icon | Meaning | Touch action |
 |------|---------|------------|
 | Message bubble with number | Unread direct messages count | Opens Messages screen |
-| Yellow envelope | Mail is waiting in your mailbox (requires the optional Mailbox Sensor) | Long-press to snooze |
+| Yellow envelope | Mail is waiting in your mailbox (requires the optional Mailbox Sensor or Home Assistant support script) | Long-press to snooze |
 | Green headlight symbol | Auto-headlights are currently ON | None (display only) |
 | Yellow golf cart | Service is due (Hrs Since Service exceeds interval) | Opens Vehicle screen |
 | Yellow fuel pump or battery | Fuel is below the low-fuel threshold; battery icon shown when Fuel Sensor Type is ADC ELECTRIC | None (display only) |
