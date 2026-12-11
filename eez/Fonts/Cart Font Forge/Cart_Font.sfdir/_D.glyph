@@ -1,0 +1,20 @@
+StartChar: D
+Encoding: 68 68 13
+Width: 1024
+Flags: W
+HStem: 622 20G<492 532>
+VStem: 384 256<-34 307>
+LayerCount: 2
+Fore
+SplineSet
+640 -34 m 1
+ 384 -34 l 1
+ 384 307 l 1
+ 177 307 l 1
+ 512 642 l 1
+ 847 307 l 1
+ 640 307 l 1
+ 640 -34 l 1
+EndSplineSet
+Validated: 1
+EndChar

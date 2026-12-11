@@ -8,3 +8,6 @@ src/ui_eez/
 
 Documentation/~GCS User Manual.md.saved.bak
 .vscode/extensions.json
+
+# EEZ Studio editor state (per user)
+*.eez-project-ui-state
